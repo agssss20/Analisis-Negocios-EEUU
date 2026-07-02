@@ -1,10 +1,15 @@
-*DESCRIPCION*
+**Description**
 
-Analisis de ventas en ciudades de los Estados Unidos , tiene como proposito introducir a traves de preguntas poder llevar a cabo la resolucion de estas para adentrarse en el mundo de ciencia de datos.
-a lo largo del proyecto se fueron realizando preguntas las cuales se respondieron a traves de graficos , los cuales demuestran
-representaciones sobre precios , unidades , etc , de los productos a disposicion. 
+Data analysis of 12 months of sales data using Jupyter Notebook. I followed the standard data analysis workflow(data loading, cleaning, exploratory analysis, visualization and drawing conclusions).
 
-*HERRAMIENTAS*
+-The information to be analyzed is:
 
-Usando la plataforma Jupyter Notebook , librerias Pandas y Matplotlib.
+-[Solving real world data science tasks with Python Pandas!] of Keith Galli, you can search it on YouTube.
 
+**TOOLS**
+
+-Pandas and Matplotlib.
+
+**About the content**
+
+The data contains hundreds of thousands of electronics store purchases broken down by month, product type, cost, purchase address, etc.
